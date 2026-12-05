@@ -4,9 +4,7 @@
 
 ### [▶ 立即打开行迹旅行计划](https://quancai242.github.io/xingji/)
 
-直接访问：<https://quancai242.github.io/xingji/>
-
-离线使用：下载仓库后打开 `xingji-travel-planner.html`。
+点一下即可使用，无需安装。离线使用：下载仓库后打开 `xingji-travel-planner.html`。
 
 一个单文件的旅行计划工具，把「行程」和「账本」放在同一个网页里：按天安排地点、在地图上选点并导航、记录谁垫付和多人分摊，最后自动算出最少的转账结算方案。打开即用，无需安装、无需构建、无后端。
 
