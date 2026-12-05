@@ -1,5 +1,13 @@
 # 行迹 · 旅行计划（Xingji）
 
+## 在线使用
+
+### [▶ 立即打开行迹旅行计划](https://quancai242.github.io/xingji/)
+
+直接访问：<https://quancai242.github.io/xingji/>
+
+离线使用：下载仓库后打开 `xingji-travel-planner.html`。
+
 一个单文件的旅行计划工具，把「行程」和「账本」放在同一个网页里：按天安排地点、在地图上选点并导航、记录谁垫付和多人分摊，最后自动算出最少的转账结算方案。打开即用，无需安装、无需构建、无后端。
 
 内置示例为「青甘环线 · 四日」。
@@ -33,25 +41,15 @@
 - 「备份 / 转移」支持导出 JSON 文件、导入 JSON 文件、复制备份文本、从文本导入
 - 备份内容包含行程、预算和账本
 
-## 使用方法
-
-1. 直接双击 `index.html`，用浏览器打开。
-2. 或在本目录启动任意静态服务器，例如：
-
-   ```bash
-   python -m http.server 8000
-   ```
-
-   然后访问 `http://localhost:8000`。
-
-3. 点击右上角可编辑旅行标题、目的地和出发日期；在「行程」页添加天数与地点，在「账本」页记账并查看结算结果。
-
-## 项目结构
+## 文件说明
 
 ```text
 xingji/
-└── index.html   # 全部 HTML / CSS / JavaScript（含内联 Leaflet）均在此文件内
+├── xingji-travel-planner.html   # 主程序：全部 HTML / CSS / JavaScript（含内联 Leaflet）
+└── index.html                   # GitHub Pages 入口，自动跳转到主程序
 ```
+
+> 主程序使用独立、描述性的文件名，避免与其他项目混淆；`index.html` 只负责跳转，不是应用本体。
 
 ## 数据说明
 
